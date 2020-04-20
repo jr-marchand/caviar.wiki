@@ -1,0 +1,1 @@
+Describe here command line parameters and usage of configuration file
